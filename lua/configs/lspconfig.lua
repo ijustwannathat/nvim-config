@@ -24,11 +24,15 @@ end
 -- }
 --
 --lspconfig.ts_ls.setup({})
-require("lsp-format").setup {}
 
-local on_attach = function(client, bufnr)
-    require("lsp-format").on_attach(client, bufnr)
+-- feature is deprecatedm i have no idea whats going on with this one. Apparently require lspconfig is deprecated, but changing
+-- to vim.lsp.config["lspconfig"] doesnt solve the problem
+
+--require("lsp-format").setup {}
+
+--local on_attach = function(client, bufnr)
+   -- require("lsp-format").on_attach(client, bufnr)
 
     -- ... custom code ...
-end
-require("lspconfig").gopls.setup { on_attach = on_attach }
+--end
+--require("lspconfig").gopls.setup { on_attach = on_attach }
