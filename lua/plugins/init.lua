@@ -12,6 +12,11 @@ return {
       require "configs.lspconfig"
     end,
   },
+  {
+    "mrcjkb/rustaceanvim",
+    version = "^8", -- Recommended
+    lazy = false,
+  },
 
   -- test new blink
   { import = "nvchad.blink.lazyspec" },
@@ -28,6 +33,9 @@ return {
         "pyright",
         "tsserver",
         "javascript",
+        "rust-analyzer",
+        "codelldb",
+        "clangd",
       },
     },
   },
